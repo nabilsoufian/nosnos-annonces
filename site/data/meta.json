@@ -1,19 +1,19 @@
 {
   "sources": {
     "otodom": {
-      "last_attempt": "2026-12-16T19:27:04+00:00",
-      "last_success": "2026-12-16T19:27:04+00:00",
+      "last_attempt": "2026-12-17T01:46:33+00:00",
+      "last_success": "2026-12-17T01:46:33+00:00",
       "count": 657,
       "error": null
     },
     "gratka": {
-      "last_attempt": "2026-12-16T19:27:04+00:00",
-      "last_success": "2026-12-16T19:27:04+00:00",
-      "count": 251,
+      "last_attempt": "2026-12-17T01:46:33+00:00",
+      "last_success": "2026-12-17T01:46:33+00:00",
+      "count": 250,
       "error": null
     }
   },
-  "updated_at": "2026-12-16T19:27:04+00:00",
+  "updated_at": "2026-12-17T01:46:33+00:00",
   "area_range": [
     120,
     220
