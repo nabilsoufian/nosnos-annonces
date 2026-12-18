@@ -1,26 +1,26 @@
 {
   "sources": {
     "otodom": {
-      "last_attempt": "2026-12-18T05:16:43+00:00",
-      "last_success": "2026-12-18T05:16:43+00:00",
-      "count": 655,
+      "last_attempt": "2026-12-18T12:40:04+00:00",
+      "last_success": "2026-12-18T12:40:04+00:00",
+      "count": 652,
       "error": null
     },
     "gratka": {
-      "last_attempt": "2026-12-18T05:16:43+00:00",
-      "last_success": "2026-12-18T05:16:43+00:00",
+      "last_attempt": "2026-12-18T12:40:04+00:00",
+      "last_success": "2026-12-18T12:40:04+00:00",
       "count": 248,
       "error": null
     }
   },
-  "updated_at": "2026-12-18T05:16:43+00:00",
+  "updated_at": "2026-12-18T12:40:04+00:00",
   "area_range": [
     120,
     220
   ],
   "eur_pln": {
-    "rate": 4.4504,
-    "date": "2026-12-17",
+    "rate": 4.447,
+    "date": "2026-12-18",
     "source": "NBP, tabela A"
   }
 }
